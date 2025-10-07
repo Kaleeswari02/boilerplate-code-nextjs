@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap'); /* You can adjust this font */
+/* Navbar wrapper */
+.navbar {
+  @apply flex items-center bg-black py-4 px-6 rounded-full border-2 border-[#2D2D2D];
+}
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+.nav-link {
+  @apply text-white text-lg font-bold mr-6 hover:text-gray-300 cursor-pointer;
+}
+
+/* Gradient button */
+.gradient-btn {
+  @apply rounded-full px-7 py-3 text-lg font-bold text-[#1E1E1E];
+  background: linear-gradient(270deg, #7928d2 0%, #399fe9 50%, #14f195 100%);
+}
